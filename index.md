@@ -6,9 +6,14 @@ title: Welcome 🤗
 
 ## Experience
 
+### Data Scientist @ [MOIA](https://www.moia.io/en)
+
+🗓️ *August 2026 - now*  
+📍 Hamburg, Germany
+
 ### Machine Learning Engineer @ [vilisto](https://www.vilisto.de/en/)
 
-🗓️ *September 2023 - now*  
+🗓️ *September 2023 - July 2026*  
 📍 Hamburg, Germany
 
 ### Full Stack Developer @ [Trifork](https://trifork.com/)
